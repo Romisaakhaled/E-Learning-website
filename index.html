@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnSphere - E-Learning Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#20112D] text-white">
+
+
+<header class="fixed top-0 w-full z-50 bg-[#20112D] shadow-lg">
+  <nav class="max-w-7xl mx-auto relative flex items-center px-6 py-4">
+    
+    <div class="text-2xl font-bold">LearnSphere</div>
+
+    <ul class="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">
+      <li><a href="#home" class="hover:text-purple-300">Home</a></li>
+      <li><a href="#courses" class="hover:text-purple-300">Courses</a></li>
+      <li><a href="#instructors" class="hover:text-purple-300">Instructors</a></li>
+      <li><a href="#contact" class="hover:text-purple-300">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- Hero -->
+<section id="home" class="relative h-screen flex items-center justify-center text-center bg-cover bg-center" 
+         style="background-image:url('https://source.unsplash.com/1600x900/?learning,education')">
+  
+
+  <div class="absolute inset-0 bg-[#20112D] opacity-70"></div>
+
+
+  <div class="relative z-10 max-w-2xl px-6 py-12 rounded-2xl bg-purple-100 shadow-lg backdrop-blur-md">
+    <h1 class="text-5xl md:text-6xl font-bold text-[#20112D] mb-6 drop-shadow-lg">
+      Welcome to LearnSphere
+    </h1>
+    <p class="text-lg md:text-xl mb-8 leading-relaxed text-gray-800">
+      Embark on a journey of knowledge with our expertly curated courses designed to empower your future.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href="#courses" 
+         class="px-6 py-3 bg-[#20112D] hover:bg-purple-900 text-white rounded-lg shadow-md transition">
+        Explore Courses
+      </a>
+      <a href="#contact" 
+         class="px-6 py-3 border border-purple-700 text-purple-700 hover:bg-purple-700 hover:text-white rounded-lg transition">
+        Get in Touch
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Courses -->
+  <section id="courses" class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-4xl font-bold text-center mb-12">Our Courses</h2>
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+    
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/img1.avif" class="w-full h-48 object-cover" alt="Web Development">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Web Development</h3>
+          <p class="text-gray-700 mb-3">Learn HTML, CSS, and more to build stunning websites.</p>
+          <a href="web-development.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/img4.jpg" class="w-full h-48 object-cover" alt="Data Science">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Data Science</h3>
+          <p class="text-gray-700 mb-3">Master data analysis and visualization techniques effectively and efficiently.</p>
+          <a href="data-science.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/img7.jpg" class="w-full h-48 object-cover" alt="Graphic Design">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Graphic Design</h3>
+          <p class="text-gray-700 mb-3">Create beautiful designs with industry-standard tools.</p>
+          <a href="graphic-design.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/img6.avif" class="w-full h-48 object-cover" alt="AI">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Artificial Intelligence</h3>
+          <p class="text-gray-700 mb-3">Build intelligent systems with cutting-edge AI techniques.</p>
+          <a href="artificial-intelligence.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/img9.png" class="w-full h-48 object-cover" alt="Mobile">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Mobile App Development</h3>
+          <p class="text-gray-700 mb-3">Create apps for iOS and Android platforms easily and quickly</p>
+          <a href="mobile-app-development.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/SC.jpg" class="w-full h-48 object-cover" alt="Cybersecurity">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Cybersecurity</h3>
+          <p class="text-gray-700 mb-3">Protect systems from major digital threats effectively.</p>
+          <a href="cybersecurity.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/CCjpg.jpg" class="w-full h-48 object-cover" alt="Cloud Computing">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Cloud Computing</h3>
+          <p class="text-gray-700 mb-3">Master cloud technologies like AWS and Azure.</p>
+          <a href="cloud-computing.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/ix2.jpg" class="w-full h-48 object-cover" alt="UI/UX">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">UI/UX Design</h3>
+          <p class="text-gray-700 mb-3">Design user-friendly interfaces and experiences.</p>
+          <a href="ui-ux-design.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+      <div class="bg-purple-100 rounded-lg shadow-md overflow-hidden hover:scale-105 transition text-black">
+        <img src="images/bcjpg.jpg" class="w-full h-48 object-cover" alt="Blockchain">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-purple-700 mb-2">Blockchain Development</h3>
+          <p class="text-gray-700 mb-3">Build decentralized applications with blockchain.</p>
+          <a href="blockchain-development.html" class="block text-center py-2 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructors -->
+ <section id="instructors" class="py-16 bg-[#20112D]">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-white mb-10">Our Instructors</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+
+      
+      <div class="bg-purple-100 rounded-lg shadow-md hover:scale-105 transition text-black flex flex-col items-center p-6">
+        <img src="images/ins1.jpg" class="w-24 h-24 rounded-full object-cover mb-4" >
+        <h3 class="text-lg font-semibold text-purple-700 mb-2">John Doe</h3>
+        <p class="text-gray-700 text-center flex-grow">Expert in Web Development with 10+ years of experience.</p>
+        
+      </div>
+
+    
+      <div class="bg-purple-100 rounded-lg shadow-md hover:scale-105 transition text-black flex flex-col items-center p-6">
+        <img src="images/ins2.jpg" class="w-24 h-24 rounded-full object-cover mb-4" >
+        <h3 class="text-lg font-semibold text-purple-700 mb-2">Jane Smith</h3>
+        <p class="text-gray-700 text-center flex-grow">Data Scientist passionate about AI and machine learning.</p>
+      </div>
+
+      
+      <div class="bg-purple-100 rounded-lg shadow-md hover:scale-105 transition text-black flex flex-col items-center p-6">
+        <img src="images/ins3.jpg" class="w-24 h-24 rounded-full object-cover mb-4" alt="Instructor 3">
+        <h3 class="text-lg font-semibold text-purple-700 mb-2">Michael Lee</h3>
+        <p class="text-gray-700 text-center flex-grow">Professional Graphic Designer with creative skills.</p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Contact us -->
+  <section id="contact" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-4xl font-bold text-center text-white mb-12">Contact Us</h2>
+    <form class="bg-purple-100 p-8 rounded-lg shadow-lg space-y-6 text-purple-900">
+      <div>
+        <label class="block mb-2">Name</label>
+        <input type="text" placeholder="Your Name" 
+          class="w-full px-4 py-2 rounded-md border border-purple-300 bg-white text-black focus:ring-2 focus:ring-purple-500"/>
+      </div>
+      <div>
+        <label class="block mb-2">Email</label>
+        <input type="email" placeholder="Your Email" 
+          class="w-full px-4 py-2 rounded-md border border-purple-300 bg-white text-black focus:ring-2 focus:ring-purple-500"/>
+      </div>
+      <div>
+        <label class="block mb-2">Message</label>
+        <textarea rows="4" placeholder="Your Message" 
+          class="w-full px-4 py-2 rounded-md border border-purple-300 bg-white text-black focus:ring-2 focus:ring-purple-500"></textarea>
+      </div>
+      <button type="submit" class="block w-full py-3 bg-purple-700 hover:bg-purple-900 text-white rounded-md">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-100 text-[#20112D] text-center py-4 mt-10">
+<p>&copy; 2025 LearnSphere. All rights reserved.</p>
+</footer>
+</body>
+</html>
